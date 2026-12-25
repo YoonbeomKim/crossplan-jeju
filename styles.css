@@ -1209,6 +1209,67 @@ h1, h2, h3, p, dl, dd, figure {
 }
 
 /* =====================================================================
+ * 시공 대상 업종 · FAQ
+ * ===================================================================== */
+.industries-grid .strength-top {
+  justify-content: flex-start;
+}
+.faq-list {
+  display: grid;
+  gap: 10px;
+  max-width: 940px;
+  margin-inline: auto;
+}
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 0 20px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.faq-item:hover {
+  border-color: #cfe3f5;
+}
+.faq-item[open] {
+  border-color: #cfe3f5;
+  box-shadow: var(--shadow);
+}
+.faq-item summary {
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+  padding: 17px 32px 17px 0;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--navy-900);
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--blue-600);
+}
+.faq-item[open] summary::after {
+  content: "−";
+}
+.faq-item .faq-a {
+  padding: 0 0 18px;
+  font-size: 0.93rem;
+  line-height: 1.72;
+  color: var(--muted);
+}
+
+/* =====================================================================
  * 반응형
  * ===================================================================== */
 @media (max-width: 1024px) {
@@ -1478,6 +1539,13 @@ h1, h2, h3, p, dl, dd, figure {
   .strengths-grid,
   .onestop-grid {
     grid-template-columns: 1fr;
+  }
+  .faq-item {
+    padding: 0 16px;
+  }
+  .faq-item summary {
+    padding: 14px 28px 14px 0;
+    font-size: 0.95rem;
   }
   .onestop-grid .strength-card:nth-child(5) {
     grid-column: auto;

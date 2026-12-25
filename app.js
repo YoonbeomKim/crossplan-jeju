@@ -380,6 +380,68 @@
   }
 
   /* ---------------------------------------------------------------
+   * 6-2) 시공 대상 업종
+   * ------------------------------------------------------------- */
+  function renderIndustries() {
+    var ind = CFG.industries;
+    var root = qs("#industries");
+    if (!root || !ind) return;
+
+    root.innerHTML =
+      '<div class="container">' +
+      '  <header class="section-head">' +
+      '    <p class="kicker">INDUSTRIES</p>' +
+      '    <h2 class="section-title">' + esc(ind.title) + "</h2>" +
+      '    <p class="section-sub">' + esc(ind.subtitle) + "</p>" +
+      "  </header>" +
+      '  <div class="strengths-grid industries-grid">' +
+      ind.items
+        .map(function (it) {
+          return (
+            '<article class="strength-card">' +
+            '  <div class="strength-top">' + ic(it.icon) + "</div>" +
+            "  <h3>" + esc(it.name) + "</h3>" +
+            "  <p>" + esc(it.text) + "</p>" +
+            (it.tag ? '<span class="tag">' + esc(it.tag) + "</span>" : "") +
+            "</article>"
+          );
+        })
+        .join("") +
+      "  </div>" +
+      "</div>";
+  }
+
+  /* ---------------------------------------------------------------
+   * 6-3) 자주 묻는 질문 (FAQ)
+   * ------------------------------------------------------------- */
+  function renderFaq() {
+    var f = CFG.faq;
+    var root = qs("#faq");
+    if (!root || !f) return;
+
+    root.innerHTML =
+      '<div class="container">' +
+      '  <header class="section-head">' +
+      '    <p class="kicker">FAQ</p>' +
+      '    <h2 class="section-title">' + esc(f.title) + "</h2>" +
+      '    <p class="section-sub">' + esc(f.subtitle) + "</p>" +
+      "  </header>" +
+      '  <div class="faq-list">' +
+      f.items
+        .map(function (it) {
+          return (
+            '<details class="faq-item">' +
+            "  <summary>" + esc(it.q) + "</summary>" +
+            '  <p class="faq-a">' + esc(it.a) + "</p>" +
+            "</details>"
+          );
+        })
+        .join("") +
+      "  </div>" +
+      "</div>";
+  }
+
+  /* ---------------------------------------------------------------
    * 7) 상담 연락처
    * ------------------------------------------------------------- */
   function renderContact() {
@@ -532,6 +594,8 @@
   renderProducts();
   renderOnestop();
   renderProcess();
+  renderIndustries();
+  renderFaq();
   renderContact();
   renderFooter();
   bindHeader();
