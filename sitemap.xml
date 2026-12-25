@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  크로스플랜 제주점 사이트맵
+  - 한 페이지(index.html) 사이트라 URL 1개입니다.
+  - 기준 주소: https://yoonbeomkim.github.io/crossplan-jeju/
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yoonbeomkim.github.io/crossplan-jeju/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/crossplan-jeju/img/og-image.jpg</image:loc>
+      <image:title>제주 유리 파티션 — 강정 크루즈터미널 알루미늄 프레임·브론즈 강화유리 시공</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/crossplan-jeju/img/hero-kangjeong.jpg</image:loc>
+      <image:title>제주 유리 파티션 — 강정 크루즈터미널 시공 현장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/crossplan-jeju/img/case-kangjeong-1.jpg</image:loc>
+      <image:title>제주 유리 파티션 시공 사례 — 알루미늄 프레임·브론즈 강화유리 파티션 완성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/crossplan-jeju/img/case-kangjeong-2.jpg</image:loc>
+      <image:title>제주 유리 파티션 시공 사례 — 브론즈 강화유리 파티션 안쪽</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/crossplan-jeju/img/case-kangjeong-3.jpg</image:loc>
+      <image:title>제주 유리 파티션 시공 사례 — 현장 설치 작업</image:title>
+    </image:image>
+  </url>
+</urlset>
