@@ -1,7 +1,7 @@
 # 크로스플랜 제주점 — 1차 홍보 홈페이지
 
 정적 웹페이지(HTML/CSS/JS) 한 벌입니다. 별도 빌드·서버 없이 폴더째 올리면 그대로 동작합니다.
-모든 경로는 상대 경로라서 `GitHub Pages`의 `works/crossplan-jeju/` 하위 폴더든, 독립 저장소 `crossplan-jeju`의 루트든 그대로 옮겨 쓸 수 있습니다.
+모든 경로는 상대 경로라서 독립 저장소 `crossplan-jeju`의 루트(GitHub Pages `https://yoonbeomkim.github.io/crossplan-jeju/`)에서 그대로 동작합니다.
 
 ## 폴더 구성
 
