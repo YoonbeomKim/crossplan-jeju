@@ -255,10 +255,10 @@
       .map(function (g) {
         return (
           '<button type="button" class="gallery-card" data-lightbox' +
-          ' data-src="' + esc(g.image) + '" data-caption="' + esc("크로스플랜 본사 시공 사례 — " + g.title + " / " + g.spec) + '"' +
-          ' aria-label="' + esc("크로스플랜 본사 시공 사례 " + g.title) + ' 사진 크게 보기">' +
+          ' data-src="' + esc(g.image) + '" data-caption="' + esc("크로스플랜 시공 사례 — " + g.title + " / " + g.spec) + '"' +
+          ' aria-label="' + esc("크로스플랜 시공 사례 " + g.title) + ' 사진 크게 보기">' +
           '  <span class="gallery-img">' +
-          '    <img src="' + esc(g.image) + '" alt="' + esc("크로스플랜 본사 시공 사례 — " + g.title + " (" + g.spec + ")") + '"' +
+          '    <img src="' + esc(g.image) + '" alt="' + esc("크로스플랜 시공 사례 — " + g.title + " (" + g.spec + ")") + '"' +
           (g.pos ? ' style="object-position:' + esc(g.pos) + '"' : "") + ">" +
           ic("expand", "photo-expand") +
           "  </span>" +
